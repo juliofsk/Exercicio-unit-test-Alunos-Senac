@@ -1,0 +1,7 @@
+{
+    "python.testing.pytestArgs": [
+        "lista-compras"
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true
+}
